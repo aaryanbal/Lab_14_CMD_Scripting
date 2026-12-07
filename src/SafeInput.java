@@ -4,8 +4,7 @@ public class SafeInput
 {   
     public static String getNonZeroLenString(Scanner pipe, String prompt)
     {
-        String retString = "";  // initialize to empty string
-
+        String retString = ""; 
         do {
             System.out.print("\n" + prompt + ": ");
             retString = pipe.nextLine();
